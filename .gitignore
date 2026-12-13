@@ -1,0 +1,32 @@
+# Guide & local notes
+REPORTLENS_DETAILED_GUIDE.md
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Raw source PDFs & temporary runtime files
+data/pdfs/
+*.pdf
+!tests/fixtures/*.pdf
+
+# Private evaluation outputs & scratch reports
+eval/outputs/
+eval/results/
+reports/
+*.bak
+.DS_Store
+Thumbs.db
