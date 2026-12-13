@@ -1,4 +1,4 @@
-"""Centralized configuration, limits, and secret resolution for ReportLens AI."""
+"""Centralized configuration, limits, and secret resolution for DocuMind."""
 
 from __future__ import annotations
 

@@ -1,1 +1,1 @@
-"""ReportLens AI core package."""
+"""DocuMind core package."""

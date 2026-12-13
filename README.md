@@ -1,6 +1,6 @@
-# ReportLens AI
+# DocuMind
 
-ReportLens AI is a multi-document conversational Question-Answering and Retrieval-Augmented Generation (RAG) web application for analyzing corporate annual reports and tabular CSV datasets, built with **Streamlit**, **SQLite FTS5**, **PyMuPDF**, **pdfplumber**, and the **Groq API**.
+DocuMind is a multi-document conversational Question-Answering and Retrieval-Augmented Generation (RAG) web application for analyzing corporate annual reports and tabular CSV datasets, built with **Streamlit**, **SQLite FTS5**, **PyMuPDF**, **pdfplumber**, and the **Groq API**.
 
 ## Architecture Highlights
 

@@ -16,7 +16,7 @@ from src.config import (
 from src.deterministic import CitationSource
 from src.retrieval import RankedHit
 
-SYSTEM_PROMPT = """You are ReportLens AI, a financial and business document analysis assistant.
+SYSTEM_PROMPT = """You are DocuMind, a financial and business document analysis assistant.
 
 STRICT GROUNDING & SAFETY RULES:
 1. Answer EXCLUSIVELY using the provided EVIDENCE blocks below. Do NOT rely on outside knowledge or memory.

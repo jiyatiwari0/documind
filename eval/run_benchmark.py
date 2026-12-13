@@ -55,7 +55,7 @@ def _write_reports(rows: list[dict[str, Any]], out_dir: Path) -> None:
             writer.writerow(flat)
 
     md_lines = [
-        "# ReportLens Benchmark Results",
+        "# DocuMind Benchmark Results",
         "",
         f"Completed questions: **{sum(1 for r in rows if r.get('status') == 'completed')}/{len(rows)}**",
         "",
@@ -213,7 +213,7 @@ def run_benchmark(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run ReportLens 35-question TCS benchmark.")
+    parser = argparse.ArgumentParser(description="Run DocuMind 35-question TCS benchmark.")
     parser.add_argument(
         "--out-dir",
         type=Path,

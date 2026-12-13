@@ -1,4 +1,4 @@
-"""Streamlit web application for ReportLens AI."""
+"""Streamlit web application for DocuMind."""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from src.storage import PermanentStore, SessionStore, open_permanent_db
 from src.upload_policy import RawUploadFile, preflight_upload_batch
 
 st.set_page_config(
-    page_title="ReportLens AI",
+    page_title="DocuMind",
     page_icon="📊",
     layout="wide",
 )
@@ -154,7 +154,7 @@ def main() -> None:
     # Sidebar Controls
     # ------------------------------------------------------------------
     with st.sidebar:
-        st.title("ReportLens AI")
+        st.title("DocuMind")
         st.caption("Grounded multi-document corporate & dataset Q&A")
 
         # 1. Permanent Reports Status
@@ -274,7 +274,7 @@ def main() -> None:
     # ------------------------------------------------------------------
     # Main Workspace
     # ------------------------------------------------------------------
-    st.header("ReportLens AI — Financial & Dataset Q&A")
+    st.header("DocuMind — Financial & Dataset Q&A")
 
     # Readiness & Credential Checks
     status_col1, status_col2 = st.columns(2)

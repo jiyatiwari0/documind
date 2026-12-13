@@ -1,1 +1,1 @@
-"""Evaluation, auditing, and quota-aware RAGAS suite for ReportLens AI."""
+"""Evaluation, auditing, and quota-aware RAGAS suite for DocuMind."""

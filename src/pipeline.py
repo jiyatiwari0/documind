@@ -24,7 +24,7 @@ from src.storage import PermanentStore, SessionStore, StoredChunk, StoredDocumen
 
 @dataclass
 class QueryResponse:
-    """Structured response returned by the ReportLens QA pipeline."""
+    """Structured response returned by the DocuMind QA pipeline."""
 
     answer: str
     sources: list[CitationSource] = field(default_factory=list)
@@ -79,7 +79,7 @@ def answer_question(
     llm_client: LLMClientProtocol | None = None,
     top_k: int = TOP_K_RETRIEVAL,
 ) -> QueryResponse:
-    """Run the full ReportLens QA pipeline from routing through safety verification."""
+    """Run the full DocuMind QA pipeline from routing through safety verification."""
     docs_in_scope = select_documents_by_tier(
         permanent_store=permanent_store,
         session_store=session_store,

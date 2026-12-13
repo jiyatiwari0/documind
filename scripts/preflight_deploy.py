@@ -1,4 +1,4 @@
-"""Offline deployment preflight checker for ReportLens AI."""
+"""Offline deployment preflight checker for DocuMind."""
 
 from __future__ import annotations
 
